@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "An 81-second product film rendered entirely from TypeScript: one deterministic function of the frame number.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AatmanAJ/replit-slides-film.git"
+  },
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.18" },

@@ -6,6 +6,8 @@ An 81-second product film rendered entirely from TypeScript: 2,418 frames at 192
 soundtrack, from one command. No video footage, screen recording or After Effects project went into it. Every frame is a
 pure function of its number. [Watch the film](docs/film.mp4), sound on.
 
+https://github.com/user-attachments/assets/744d4a68-d24d-4541-a11e-553c81a7c8b6
+
 Fork it and make it yours. If you are a coding agent, start with [AGENTS.md](AGENTS.md).
 
 It is a study: a shot-for-shot recreation in code of the launch film for Replit Slides, made to learn how that film
